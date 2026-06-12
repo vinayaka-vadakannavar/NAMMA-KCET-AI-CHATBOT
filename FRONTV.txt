@@ -1,0 +1,19 @@
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Predictor from "./components/Predictor";
+import Chatbot from "./components/Chatbot";
+import Footer from "./components/Footer";
+
+function App() {
+  return (
+    <>
+      <Navbar />
+      <Hero />
+      <Predictor />
+      <Chatbot />
+      <Footer />
+    </>
+  );
+}
+
+export default App;
